@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="12" y1="8" x2="36" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <filter id="shieldShadow" x="0" y="0" width="48" height="48" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#3b82f6" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Shield Shell -->
+  <path d="M24 4L39 9.5V20.5C39 30.5 32.5 39.5 24 43C15.5 39.5 9 30.5 9 20.5V9.5L24 4Z" 
+        fill="url(#shieldGrad)" 
+        stroke="url(#glowGrad)" 
+        stroke-width="1.75" 
+        stroke-linejoin="round"
+        filter="url(#shieldShadow)"/>
+
+  <!-- Inner Cyber Nodes / Evidence Matrix -->
+  <circle cx="24" cy="15" r="2" fill="#38bdf8" />
+  <circle cx="17" cy="24" r="2" fill="#38bdf8" />
+  <circle cx="31" cy="24" r="2" fill="#38bdf8" />
+  <circle cx="24" cy="33" r="2" fill="#38bdf8" />
+
+  <path d="M24 15L17 24M24 15L31 24M17 24L24 33M31 24L24 33M17 24H31" 
+        stroke="#38bdf8" 
+        stroke-width="1.2" 
+        stroke-dasharray="2 1" 
+        opacity="0.5"/>
+
+  <!-- Verification Check Mark with Magnifier Lens Motif -->
+  <path d="M19 24.5L22.5 28L29 20" 
+        stroke="#ffffff" 
+        stroke-width="2.6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+</svg>
